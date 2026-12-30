@@ -1,0 +1,20 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Noto Sans TC", sans-serif; background: #f5f7fa; color: #222; }
+.header { background: #2b6cb0; color: #fff; padding: 16px 24px; }
+.header h1 { margin: 0; font-size: 22px; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; padding: 16px 24px; }
+.controls input, .controls select { padding: 8px 10px; border: 1px solid #ccd; border-radius: 6px; font-size: 14px; }
+.controls input { flex: 1; min-width: 200px; }
+.results { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; padding: 0 24px 24px; }
+.card { background: #fff; border-radius: 10px; padding: 16px; box-shadow: 0 1px 4px rgba(0,0,0,.1); }
+.card h2 { margin: 0 0 4px; font-size: 17px; }
+.meta { color: #666; font-size: 13px; margin-bottom: 10px; }
+.price-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.price-table td { padding: 6px 4px; border-top: 1px solid #eee; }
+.price-table .price { text-align: right; font-weight: 600; }
+.price-table tr.best { background: #f0fff4; }
+.price-table tr.best .price { color: #c53030; }
+.badge { background: #c53030; color: #fff; font-size: 11px; padding: 1px 6px; border-radius: 8px; margin-left: 4px; }
+.btn { display: inline-block; padding: 4px 10px; background: #2b6cb0; color: #fff; border-radius: 5px; text-decoration: none; font-size: 13px; }
+.btn:hover { background: #2c5282; }
+.empty, .footer { text-align: center; color: #888; padding: 24px; grid-column: 1 / -1; }

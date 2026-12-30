@@ -1,0 +1,72 @@
+{
+  "updatedAt": "2026-12-30",
+  "products": [
+    {
+      "id": 1,
+      "brand": "Acuvue",
+      "name": "Oasys 1-Day",
+      "type": "日拋",
+      "qty": 30,
+      "prices": {
+        "momo": {
+          "price": 780
+        },
+        "pchome": {
+          "price": 760
+        },
+        "shopee": {
+          "price": 720
+        },
+        "yahoo": {}
+      }
+    },
+    {
+      "id": 2,
+      "brand": "Bausch + Lomb",
+      "name": "Ultra 月拋",
+      "type": "月拋",
+      "qty": 6,
+      "prices": {
+        "momo": {
+          "price": 1050
+        },
+        "pchome": {
+          "price": 1100
+        },
+        "shopee": {
+          "price": 980
+        }
+      }
+    },
+    {
+      "id": 3,
+      "brand": "Alcon",
+      "name": "Dailies Total1",
+      "type": "日拋",
+      "qty": 30,
+      "prices": {
+        "momo": {
+          "price": 950
+        },
+        "shopee": {
+          "price": 910
+        },
+        "yahoo": {
+          "price": 960
+        }
+      }
+    },
+    {
+      "id": 4,
+      "brand": "CooperVision",
+      "name": "Biofinity",
+      "type": "月拋",
+      "qty": 6,
+      "prices": {
+        "pchome": {},
+        "shopee": {},
+        "yahoo": {}
+      }
+    }
+  ]
+}
